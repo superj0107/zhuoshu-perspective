@@ -147,6 +147,15 @@ zhuoshu-perspective/
 └── LICENSE
 ```
 
+## 同系列
+
+把多位健身教练蒸馏成中文 persona skill 的合集，欢迎顺手点个 ⭐：
+
+- [凯圣王 · 训练思维操作系统](https://github.com/superj0107/kaishengwang-perspective) — 频率、动作质量、有效组、肩胛/髋底座
+- [谭成义 · 训练思维操作系统](https://github.com/superj0107/tanchengyi-perspective) — 精准发力、地基开发、反焦虑增肌
+- [陈柏龄 · 训练思维操作系统](https://github.com/superj0107/chenboling-perspective) — 量化标准、分层次匹配、反碎片化
+- [叔贵 · 训练思维操作系统](https://github.com/superj0107/shugui-perspective) — 居家体态、减脂、反智商税
+
 ## Author
 
 `superj0107`
