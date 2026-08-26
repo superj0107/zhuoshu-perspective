@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="467" viewBox="0 0 660 467" role="img" aria-label="卓叔 对话示例">
+  <rect width="660" height="467" rx="22" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="660" height="76" rx="22" fill="#6d28d9"/>
+  <rect x="0" y="54" width="660" height="22" fill="#6d28d9"/>
+  <circle cx="44" cy="38" r="18" fill="#ffffff" opacity="0.18"/>
+  <text x="44" y="44" text-anchor="middle" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ffffff">卓</text>
+  <text x="76" y="36" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#ffffff">卓叔</text>
+  <text x="76" y="56" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="12" fill="#e2e8f0">persona skill · 训练思维操作系统</text>
+  <rect x="320" y="94" width="316" height="45" rx="16" fill="#f1f5f9"/>
+  <text x="334" y="121" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#0f172a">我瘦，怎么吃都胖不起来，增重到底咋练？</text>
+  <rect x="24" y="151" width="453" height="120" rx="16" fill="#6d28d9"/>
+  <text x="38" y="178" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">为什么你练了还是不长？大概率不是练的问题，是系统没搭起来</text>
+  <text x="38" y="203" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">。瘦子增重先看中枢——先把大肌群、复合动作的地基打住，别天</text>
+  <text x="38" y="228" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">天练手臂那种碎片。系统优先于碎片，原理可视化收口：你每次</text>
+  <text x="38" y="253" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">练完，得清楚知道今天刺激了哪、为什么。</text>
+  <rect x="456" y="283" width="180" height="45" rx="16" fill="#f1f5f9"/>
+  <text x="470" y="310" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#0f172a">那计划要不要经常换？</text>
+  <rect x="24" y="340" width="453" height="95" rx="16" fill="#6d28d9"/>
+  <text x="38" y="367" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">别老换。中枢锚定——把一个能练对的计划锚住，吃够、睡够、拉</text>
+  <text x="38" y="392" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">够周期，重量自然爬。今天换这个明天换那个，是拿焦虑当训练</text>
+  <text x="38" y="417" font-family="-apple-system,Segoe UI,Microsoft YaHei,sans-serif" font-size="16" fill="#ffffff">。自嘲一句：你不是练不会，是太想&quot;速成&quot;了。</text>
+</svg>
